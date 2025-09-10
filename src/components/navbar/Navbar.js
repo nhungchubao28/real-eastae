@@ -2,11 +2,14 @@ import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import logo from "../../images/logo/logo.png";
-import { Button } from "react-bootstrap";
+import CustomConnectButton from "../wallet/CustomConnectButton";
+import { useAccount } from 'wagmi';
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./navbar.css";
 
 function NavBar() {
+  const { isConnected, address } = useAccount();
+
   return (
     <Navbar expand="lg" className="py-3">
       <Container>
@@ -26,12 +29,9 @@ function NavBar() {
         <div className="d-flex align-items-center order">
           <span className="line d-lg-inline-block d-none"></span>
           <i className="fa-regular fa-heart"></i>
-          <Button
-            variant="primary"
-            className="btn-primary d-none d-lg-inline-block"
-          >
-            Connect Wallet
-          </Button>
+          <div className="ms-3">
+            <CustomConnectButton />
+          </div>
         </div>
       </Container>
     </Navbar>
