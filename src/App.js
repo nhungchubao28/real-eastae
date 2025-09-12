@@ -1,4 +1,4 @@
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { WagmiProvider } from 'wagmi';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { RainbowKitProvider } from '@rainbow-me/rainbowkit';
@@ -13,6 +13,8 @@ import Loading from "./pages/Header";
 import Partners from "./pages/Partners";
 import Properties from "./pages/Properties";
 import Subscribe from "./pages/Subscribe";
+import MarketplaceDemo from "./pages/MarketplaceDemo";
+import PropertyDetail from "./pages/PropertyDetail";
 
 const queryClient = new QueryClient();
 
@@ -23,17 +25,25 @@ function App() {
         <QueryClientProvider client={queryClient}>
           <RainbowKitProvider>
             <WalletProvider>
-              <BrowserRouter>
-                <NavBar />
-                <Loading />
-                <Partners />
-                <Properties />
-                <AboutUs />
-                <Developers />
-                <Join />
-                <Subscribe />
-                <Footer />
-              </BrowserRouter>
+                <BrowserRouter>
+                  <NavBar />
+                  <Routes>
+                    <Route path="/marketplace" element={<MarketplaceDemo />} />
+                    <Route path="/property/:id" element={<PropertyDetail />} />
+                    <Route path="/" element={
+                      <>
+                        <Loading />
+                        <Partners />
+                        <Properties />
+                        <AboutUs />
+                        <Developers />
+                        <Join />
+                        <Subscribe />
+                      </>
+                    } />
+                  </Routes>
+                  <Footer />
+                </BrowserRouter>
             </WalletProvider>
           </RainbowKitProvider>
         </QueryClientProvider>

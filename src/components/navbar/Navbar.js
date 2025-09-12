@@ -3,12 +3,11 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import logo from "../../images/logo/logo.png";
 import CustomConnectButton from "../wallet/CustomConnectButton";
-import { useAccount } from 'wagmi';
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./navbar.css";
 
 function NavBar() {
-  const { isConnected, address } = useAccount();
+  // const { isConnected, address } = useAccount();
 
   return (
     <Navbar expand="lg" className="py-3">
@@ -19,7 +18,8 @@ function NavBar() {
         <Navbar.Toggle aria-controls="navbarScroll" />
         <Navbar.Collapse id="navbarScroll">
           <Nav className="me-auto my-2 my-lg-0" navbarScroll>
-            <Nav.Link href="#action1">Marketplace</Nav.Link>
+            <Nav.Link href="/">Home</Nav.Link>
+            <Nav.Link href="/marketplace">Marketplace</Nav.Link>
             <Nav.Link href="#action2" className="px-lg-3">
               About Us
             </Nav.Link>
@@ -28,7 +28,7 @@ function NavBar() {
         </Navbar.Collapse>
         <div className="d-flex align-items-center order">
           <span className="line d-lg-inline-block d-none"></span>
-          <i className="fa-regular fa-heart"></i>
+          <i className="fa-regular fa-heart" style={{ marginRight: '16px', color: '#8a939b', fontSize: '18px' }}></i>
           <div className="ms-3">
             <CustomConnectButton />
           </div>

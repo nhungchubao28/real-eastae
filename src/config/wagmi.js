@@ -1,10 +1,6 @@
 import { getDefaultConfig } from '@rainbow-me/rainbowkit';
 import {
-  arbitrum,
-  base,
-  mainnet,
-  optimism,
-  polygon,
+  baseSepolia,
   sepolia,
 } from 'wagmi/chains';
 
@@ -12,12 +8,8 @@ export const config = getDefaultConfig({
   appName: 'Pro House Real Estate',
   projectId: 'YOUR_PROJECT_ID', // Get this from https://cloud.walletconnect.com
   chains: [
-    mainnet,
-    polygon,
-    optimism,
-    arbitrum,
-    base,
-    ...(process.env.NODE_ENV === 'development' ? [sepolia] : []),
+    sepolia,
+    baseSepolia,
   ],
   ssr: false, // If your dApp uses server side rendering (SSR)
 });

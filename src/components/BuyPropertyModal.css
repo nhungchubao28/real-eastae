@@ -1,0 +1,260 @@
+.modern-property-modal .modal-dialog {
+  max-width: 800px;
+}
+
+.modern-property-modal .modal-content {
+  background: #1a1a1a;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+.modern-modal-header {
+  border: none;
+  padding: 30px 30px 0 30px;
+}
+
+.modern-modal-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.modern-modal-header p {
+  color: #888;
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+.modern-modal-body {
+  padding: 30px;
+}
+
+.modern-main-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.modern-property-images {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modern-main-image {
+  width: 100%;
+  height: 280px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.modern-main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modern-thumbnail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.modern-thumbnail {
+  width: 100%;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.modern-thumbnail:hover {
+  transform: scale(1.05);
+}
+
+.modern-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modern-purchase-section h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.modern-payment-options {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.modern-payment-btn {
+  background: #333;
+  border: 2px solid #444;
+  border-radius: 15px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 80px;
+}
+
+.modern-payment-btn.active {
+  background: #444;
+  border-color: #666;
+}
+
+.modern-payment-btn:hover {
+  background: #444;
+}
+
+.modern-payment-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 12px;
+  background: transparent;
+}
+
+.modern-usdt-icon {
+  background: transparent;
+}
+
+.modern-usdc-icon {
+  background: transparent;
+}
+
+.modern-eth-icon {
+  background: transparent;
+}
+
+.modern-payment-btn span {
+  color: #ccc;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.modern-amount-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.modern-amount-input {
+  background: #333;
+  border: 2px solid #444;
+  border-radius: 15px;
+  padding: 15px 20px;
+  color: white;
+  font-size: 16px;
+  width: 100%;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modern-amount-input input {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  outline: none;
+  flex: 1;
+}
+
+.modern-currency-label {
+  color: #888;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.modern-minimum-text {
+  color: #666;
+  font-size: 12px;
+  margin-bottom: 30px;
+}
+
+.modern-summary-section {
+  border-top: 1px solid #333;
+  padding-top: 25px;
+  margin-bottom: 30px;
+}
+
+.modern-summary-section h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.modern-summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+.modern-summary-row.total {
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  margin-top: 15px;
+  font-weight: 600;
+  color: white;
+  font-size: 16px;
+}
+
+.modern-purchase-btn {
+  background: linear-gradient(135deg, #0052ff 0%, #0040cc 100%);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s;
+}
+
+.modern-purchase-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 82, 255, 0.3);
+}
+
+.modern-purchase-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .modern-main-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .modern-modal-header,
+  .modern-modal-body {
+    padding: 20px;
+  }
+  
+  .modern-modal-header h1 {
+    font-size: 28px;
+  }
+}

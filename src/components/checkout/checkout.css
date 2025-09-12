@@ -1,0 +1,462 @@
+/* Crypto Checkout Styles - Dark Theme */
+.crypto-checkout {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #121420;
+  min-height: 100vh;
+  color: white;
+  position: relative;
+}
+
+/* Add the same background effect as home page */
+.crypto-checkout::before {
+  content: "";
+  position: absolute;
+  display: block;
+  top: 10%;
+  right: -5%;
+  width: 200px;
+  height: 200px;
+  background-color: #356df6;
+  border-radius: 50%;
+  filter: blur(15rem);
+  z-index: -1;
+  opacity: 0.3;
+}
+
+.crypto-checkout::after {
+  content: "";
+  position: absolute;
+  display: block;
+  bottom: 20%;
+  left: -10%;
+  width: 150px;
+  height: 150px;
+  background-color: #356df6;
+  border-radius: 50%;
+  filter: blur(12rem);
+  z-index: -1;
+  opacity: 0.2;
+}
+
+.crypto-checkout .container {
+  background-color: transparent;
+  position: relative;
+  z-index: 1;
+}
+
+.crypto-checkout .card {
+  background-color: #1b1f33;
+  border: 1px solid #3d4467;
+  color: white;
+}
+
+.crypto-checkout .card-header {
+  background-color: #1b1f33;
+  border-bottom: 1px solid #3d4467;
+  color: white;
+}
+
+.crypto-selector .card {
+  transition: all 0.3s ease;
+  border: 2px solid #3d4467;
+  background-color: #1b1f33;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.crypto-selector .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(53, 109, 246, 0.2);
+  border-color: #356df6;
+}
+
+.crypto-selector .card.selected {
+  border-color: #356df6;
+  background: linear-gradient(135deg, #1e2749 0%, #252a47 100%);
+  box-shadow: 0 8px 25px rgba(53, 109, 246, 0.3);
+}
+
+.crypto-selector .card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(53, 109, 246, 0.1),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.crypto-selector .card:hover::before {
+  left: 100%;
+}
+
+.property-card {
+  transition: all 0.3s ease;
+  border: 1px solid #3d4467;
+  background-color: #1b1f33;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.property-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(53, 109, 246, 0.15);
+  border-color: #356df6;
+}
+
+.property-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(53, 109, 246, 0.1),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.property-card:hover::before {
+  left: 100%;
+}
+
+.property-card .card-title {
+  color: white;
+}
+
+.property-card .card-text {
+  color: #c3c5ce;
+}
+
+.property-image {
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+.property-image img:hover {
+  transform: scale(1.05);
+}
+
+.cart-item {
+  border-bottom: 1px solid #3d4467;
+  padding: 1rem 0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantity-controls button {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-summary {
+  background: linear-gradient(135deg, #1b1f33 0%, #252a47 100%);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #3d4467;
+  color: white;
+}
+
+.crypto-icons {
+  font-size: 1.5rem;
+}
+
+.status-badge {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+.transaction-hash {
+  font-family: 'Courier New', monospace;
+  font-size: 0.875rem;
+  word-break: break-all;
+  background: #252a47;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #3d4467;
+  color: white;
+}
+
+.checkout-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+.checkout-step {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  margin: 0 0.5rem;
+  background: #1b1f33;
+  color: #c3c5ce;
+  border: 1px solid #3d4467;
+}
+
+.checkout-step.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.checkout-step.completed {
+  background: #28a745;
+  color: white;
+  border-color: #28a745;
+}
+
+.price-breakdown {
+  background: #1b1f33;
+  border: 1px solid #3d4467;
+  border-radius: 8px;
+  padding: 1rem;
+  color: white;
+}
+
+.crypto-amount {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--bs-primary);
+  font-family: 'Courier New', monospace;
+}
+
+.wallet-info {
+  background: linear-gradient(135deg, #1b1f33 0%, #252a47 100%);
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid #3d4467;
+  color: white;
+}
+
+.security-notice {
+  background: #2a2f42;
+  border: 1px solid #3d4467;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #ffc107;
+}
+
+.order-success {
+  background: linear-gradient(135deg, #1b2e1f 0%, #2d4a32 100%);
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid #28a745;
+  color: white;
+}
+
+.loading-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid var(--bs-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .crypto-selector {
+    margin-bottom: 1rem;
+  }
+  
+  .property-card {
+    margin-bottom: 1rem;
+  }
+  
+  .checkout-steps {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .crypto-amount {
+    font-size: 1rem;
+  }
+}
+
+/* Additional Dark Theme Elements */
+.crypto-checkout .text-muted {
+  color: #c3c5ce !important;
+}
+
+.crypto-checkout .bg-light {
+  background-color: #252a47 !important;
+  border: 1px solid #3d4467;
+}
+
+.crypto-checkout .alert-info {
+  background: linear-gradient(135deg, #1b2e3e 0%, #1e3142 100%);
+  border: 1px solid #17a2b8;
+  border-radius: 12px;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.crypto-checkout .alert-info::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #17a2b8, #20c997, #17a2b8);
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.crypto-checkout .alert-success {
+  background-color: #1b2e1f;
+  border-color: #28a745;
+  color: #28a745;
+}
+
+.crypto-checkout .alert-danger {
+  background-color: #2e1b1b;
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.crypto-checkout .alert-warning {
+  background-color: #2e2a1b;
+  border-color: #ffc107;
+  color: #ffc107;
+}
+
+.crypto-checkout .form-control {
+  background-color: #252a47;
+  border-color: #3d4467;
+  color: white;
+}
+
+.crypto-checkout .form-control:focus {
+  background-color: #252a47;
+  border-color: #007bff;
+  color: white;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.crypto-checkout .form-label {
+  color: #c3c5ce;
+}
+
+.crypto-checkout .btn-primary {
+  background: linear-gradient(135deg, #356df6 0%, #007bff 100%);
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.crypto-checkout .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(53, 109, 246, 0.4);
+  background: linear-gradient(135deg, #4a7df7 0%, #1a88ff 100%);
+}
+
+.crypto-checkout .btn-primary:active {
+  transform: translateY(0);
+}
+
+.crypto-checkout .btn-outline-primary {
+  color: #007bff;
+  border-color: #007bff;
+}
+
+.crypto-checkout .btn-outline-primary:hover {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+.crypto-checkout .btn-outline-secondary {
+  color: #c3c5ce;
+  border-color: #3d4467;
+}
+
+.crypto-checkout .btn-outline-secondary:hover {
+  background-color: #3d4467;
+  border-color: #3d4467;
+  color: white;
+}
+
+.crypto-checkout .nav-pills .nav-link {
+  color: #c3c5ce;
+  background-color: transparent;
+  border: 1px solid #3d4467;
+  margin: 0 0.5rem;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.crypto-checkout .nav-pills .nav-link.active {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.crypto-checkout .nav-pills .nav-link:hover:not(.active) {
+  background-color: #1b1f33;
+  color: white;
+  transform: translateY(-1px);
+  border-color: #5a6381;
+}
+
+.crypto-checkout .badge {
+  position: relative;
+  top: -2px;
+  left: 5px;
+}

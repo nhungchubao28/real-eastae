@@ -1,24 +1,11 @@
 import { getDefaultConfig } from '@rainbow-me/rainbowkit';
-import { mainnet, polygon, optimism, arbitrum, base, sepolia } from 'wagmi/chains';
-
-export const config = getDefaultConfig({
-  appName: 'Real Estate DApp',
-  projectId: 'YOUR_PROJECT_ID', // Ganti dengan projectId dari https://cloud.walletconnect.com
-  chains: [mainnet, polygon, optimism, arbitrum, base, sepolia],
-  ssr: false,
-});import { getDefaultConfig } from '@rainbow-me/rainbowkit';
 import {
-  mainnet,
-  polygon,
-  optimism,
-  arbitrum,
-  base,
   sepolia,
 } from 'wagmi/chains';
 
 export const config = getDefaultConfig({
   appName: 'Pro House - Real Estate',
-  projectId: 'YOUR_PROJECT_ID', // Get this from https://cloud.walletconnect.com
-  chains: [mainnet, polygon, optimism, arbitrum, base, sepolia],
+  projectId: process.env.REACT_APP_WALLETCONNECT_PROJECT_ID || '3edb0ee565402a16259f5dabb5c427ff',
+  chains: [sepolia],
   ssr: false,
 });
